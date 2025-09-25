@@ -49,4 +49,8 @@ public class EmployeeController {
 //        return "Employee added!";
 //    }
 
+    @GetMapping("health") // http://localhost:9091/get-all
+    public String gethealth() {
+        return "Beautiful Life";
+    }
 }
